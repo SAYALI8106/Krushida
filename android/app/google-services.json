@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947579167828",
+    "project_id": "krushida-dev",
+    "storage_bucket": "krushida-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947579167828:android:6982d2d3bde066014179c1",
+        "android_client_info": {
+          "package_name": "com.example.krushida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMWnL3ywYQ-sTTCsd_FZm-YNbQnQ9dGMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

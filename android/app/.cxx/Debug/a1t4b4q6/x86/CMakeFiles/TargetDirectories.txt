@@ -1,0 +1,2 @@
+C:/Users/HP/Desktop/krushida/android/app/.cxx/Debug/a1t4b4q6/x86/CMakeFiles/edit_cache.dir
+C:/Users/HP/Desktop/krushida/android/app/.cxx/Debug/a1t4b4q6/x86/CMakeFiles/rebuild_cache.dir

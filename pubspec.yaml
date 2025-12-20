@@ -1,0 +1,63 @@
+name: krushida
+description: "Krushida – A farmer-centric agri-tech mobile application"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  lottie: ^3.1.0
+  flutter:
+    sdk: flutter
+
+  # UI Icons
+  cupertino_icons: ^1.0.8
+
+  # Firebase Core Services
+
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+ 
+  
+
+  # State Management
+  provider: ^6.1.2
+  firebase_app_check: ^0.4.1+2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^2.0.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/branding/krushida_logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # You can enable assets later
+  assets:
+    - assets/branding/krushida_logo.png
+    - assets/branding/krushida_logo2.png
+    - assets/animations/krushida.json
+    - assets/data/Krushida_Location.json
+    - assets/branding/krushida_icon.png
+    - assets/data/krushida_master_data.json
+  #   - assets/icons/
+
+  # You can enable custom fonts later
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700

@@ -1,0 +1,382 @@
+{
+"state_master":[
+ {
+  "stateCode": "MH",
+  "stateNameEn": "Maharashtra",
+  "stateNameMr": "महाराष्ट्र",
+  "active": true
+ }
+],
+"district_master":[
+ {
+  "districtCode": "MH_JALNA",
+  "districtNameEn": "Jalna",
+  "districtNameMr": "जालना",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "districtCode": "MH_AURANGABAD",
+  "districtNameEn": "Aurangabad",
+  "districtNameMr": "औरंगाबाद",
+  "stateCode": "MH",
+  "active": true
+ }
+],
+"taluka_master":[
+ {
+  "talukaCode": "MH_CHH_SAMBHAJIANAGAR_CHH_SAMBHAJIANAGAR",
+  "talukaNameEn": "Chh.Sambhajinagar",
+  "talukaNameMr": "छ.संभाजीनगर",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJIANAGAR_KHULTABAD",
+  "talukaNameEn": "Khultabad",
+  "talukaNameMr": "खुलताबाद",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_KANNA",
+  "talukaNameEn": "Kannad",
+  "talukaNameMr": "कन्नड",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_PAITHAN",
+  "talukaNameEn": "Paithan",
+  "talukaNameMr": "पैठण",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR",
+  "talukaNameEn": "Gangapur",
+  "talukaNameMr": "गंगापूर",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_VAIJAPUR",
+  "talukaNameEn": "Vaijapur",
+  "talukaNameMr": "वैजापूर",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_SILLOD",
+  "talukaNameEn": "Sillod",
+  "talukaNameMr": "सिल्लोड",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_SOEGAON",
+  "talukaNameEn": "Soegaon",
+  "talukaNameMr": "सोयगाव",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_PHULAMBRI",
+  "talukaNameEn": "Phulambri",
+  "talukaNameMr": "फुलंब्री",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_JALNA",
+  "talukaNameEn": "Jalna",
+  "talukaNameMr": "जालना",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_BHOKARDAN",
+  "talukaNameEn": "Bhokardan",
+  "talukaNameMr": "भोकरदन",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_JAFRABAD",
+  "talukaNameEn": "Jafrabad",
+  "talukaNameMr": "जाफ्राबाद",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_BADNAPUR",
+  "talukaNameEn": "Badnapur",
+  "talukaNameMr": "बदनापूर",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_AMBAD",
+  "talukaNameEn": "Ambad",
+  "talukaNameMr": "अंबड",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_GHANSWANGI",
+  "talukaNameEn": "Ghansawangi",
+  "talukaNameMr": "घनसावंगी",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_MANTHA",
+  "talukaNameEn": "Mantha",
+  "talukaNameMr": "मंठा",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ },
+ {
+  "talukaCode": "MH_JALNA_PARTUR",
+  "talukaNameEn": "Partur",
+  "talukaNameMr": "परतूर",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "active": true
+ }
+],
+"mandi_master":[
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_APMC",
+  "mandiAddressEn": "\tJadhavwadi, Jalgaon Road, Aurangabad ",
+  "mandiAddressMr": "जाधववाडी, जळगाव रोड, औरंगाबाद",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_CHH_SAMBHAJINAGAR",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Bajra, wheat, jowar, maize, pigeon pea",
+  "mainCropsMr": "बाजरी,गहू,ज्वारी,मका,तूर",
+  "upbajarSamitis": "पिंप्रीराजा",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_KANNAD_APMC",
+  "mandiAddressEn": "Mu. Po. Kannad, Ta. Kannad, Dist. Aurangabad",
+  "mandiAddressMr": "मु. पो. कन्नड, ता. कन्नड, जि. औरंगाबाद",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_KANNAD",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Wheat, Cotton, Gram",
+  "mainCropsMr": "कापूस,बाजरी,गहू,ज्वारी,मका,हरभरा,मूग,तूर,उडीद,सोयाबिन,आले",
+  "upbajarSamitis": "चिंचोली (लिंबाजी),चापानेर,देवगांव (रंगारी)\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_KHULTABAD_APMC",
+  "mandiAddressEn": "Agricultural Produce Market Committee, Khulatabad",
+  "mandiAddressMr": "\tकृषी उत्पन्न बाजार समिती, खुलताबाद",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_KHULTABAD",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, Wheat, Soybean",
+  "mainCropsMr": "कापूस,मका,सोयाबिन",
+  "upbajarSamitis": "NO",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_PAITHAN_APMC",
+  "mandiAddressEn": "        at.post krushi uttpanna bazar samittee paithan tq.paithan dist.aurangabad",
+  "mandiAddressMr": "पोस्ट कृषी उत्पन्न बाजार समिती, पैठण, तालुका पैठण, जिल्हा औरंगाबाद",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_PAITHAN",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, millet, wheat, sorghum, maize, chickpea, moth bean, green gram, pigeon pea, soybean, sweet orange, onion",
+  "mainCropsMr": "कापूस,बाजरी,गहू,ज्वारी,मका,हरभरा,मटकी,मूग,तूर,सोयाबिन,मोसंबी,कांदा",
+  "upbajarSamitis": "पाचोर,बिडकिण,विहामांढवा",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR_APMC",
+  "mandiAddressEn": "Ta. Gangapur, Dist. Aurangabad",
+  "mandiAddressMr": "ता.गंगापूर, जि.औरंगाबाद",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, Pearl millet, Wheat, Sorghum, Maize, Chickpea, Onion",
+  "mainCropsMr": "कापूस,बाजरी,गहू,ज्वारी,मका,हरभरा,कांदा",
+  "upbajarSamitis": "तुर्काबाद(खराडी),वाळुज\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_PHULAMBRI_APMC",
+  "mandiAddressEn": "Ta. Phulambri, Dist. Aurangabad - 431111",
+  "mandiAddressMr": "        ता. फुलंब्री जि.औरंगाबाद -431111",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_PHULAMBRI",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, wheat, maize, green gram, pigeon pea",
+  "mainCropsMr": "कापूस,गहू,मका,मूग,तूर",
+  "upbajarSamitis": "निधोना\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_LASURSTATION_APMC",
+  "mandiAddressEn": "Ta. Gangapur, Dist. Chhatrapati Sambhajinagar",
+  "mandiAddressMr": "        ता.गंगापूर, जि.छत्रपती संभाजीनगर",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, pearl millet, wheat, sorghum, maize, pigeon pea, onion",
+  "mainCropsMr": "कापूस,बाजरी,गहू,ज्वारी,मका,तूर,कांदा",
+  "upbajarSamitis": "NO",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_SOYGAON_APMC",
+  "mandiAddressEn": "Agricultural Produce Market Committee, Soygaon, Dist. Aurangabad 431120",
+  "mandiAddressMr": "        कृषि उत्पन्न बाजार समिती सोयगाव जि. ऑरंगाबाद 431120",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_SOYGAON",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, millet, wheat, sorghum, maize, soybean, banana",
+  "mainCropsMr": "कापूस,बाजरी,गहू,ज्वारी,मका,सोयाबिन,केळी",
+  "upbajarSamitis": "NO",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_VAIJAPUR_APMC",
+  "mandiAddressEn": "\tmarket yard vaijapur",
+  "mandiAddressMr": "मार्केट यार्ड वैजापूर",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_VAIJAPUR",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, millet, wheat, maize, chickpea, green gram, pigeon pea, peanuts, soybean, onion",
+  "mainCropsMr": "कापूस,बाजरी,गहू,मका,हरभरा,मूग,तूर,भूईमूग, शेंगा,सोयाबिन,कांदा",
+  "upbajarSamitis": "शिऊर",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_CHH_SAMBHAJINAGAR_SILLOD_APMC",
+  "mandiAddressEn": "Sillod, Taluka Sillod, District Chhatrapati Sambhajinagar",
+  "mandiAddressMr": "        सिल्लोड ता. सिल्लोड जि. छत्रपती संभाजीनगर",
+  "talukaCode": "MH_CHH_SAMBHAJINAGAR_SILLOD",
+  "districtCode": "MH_CHH_SAMBHAJINAGAR",
+  "stateCode": "MH",
+  "mainCropsEn": "Silod cotton, millet, wheat, maize, chickpea, soybean",
+  "mainCropsMr": "कापूस,बाजरी,गहू,मका,हरभरा,सोयाबिन",
+  "upbajarSamitis": "भराडी,अजिंठा,अंभाई,अंधारी,सोयगाव",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_JALNA_APMC",
+  "mandiAddressEn": "Sillod, Taluka Sillod, District Chhatrapati Sambhajinagar",
+  "mandiAddressMr": "सिल्लोड ता. सिल्लोड जि. छत्रपती संभाजीनगर",
+  "talukaCode": "MH_JALNA_JALNA",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Silod cotton, millet, wheat, maize, chickpea, soybean",
+  "mainCropsMr": "कापूस,बाजरी,गहू,मका,हरभरा,सोयाबिन",
+  "upbajarSamitis": "भराडी,अजिंठा,अंभाई,अंधारी,सोयगाव",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_AMBAD_APMC",
+  "mandiAddressEn": "New bitter gourd ambad",
+  "mandiAddressMr": "\tनवा मोंढा अंबड",
+  "talukaCode": "MH_JALNA_AMBAD",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, wheat, sorghum, mung bean, pigeon pea",
+  "mainCropsMr": "कापूस,गहू,ज्वारी,मूग,तूर",
+  "upbajarSamitis": "अंबड,जामखेड,शहागड\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_ASHTI_APMC",
+  "mandiAddressEn": "\tAPMC Ashti Tq.partur dis Jalna",
+  "mandiAddressMr": "एपीएमसी अश्टी, तालुका पारतूर, जिल्हा जालना",
+  "talukaCode": "MH_JALNA_ASHTI",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, Pearl millet, Wheat, Sorghum, Chickpea, Green gram, Pigeon pea, Black gram, Lentil, Horse gram, Soybean, Sunflower",
+  "mainCropsMr": "कापूस,बाजरी,गहू,ज्वारी,हरभरा,मूग,तूर,उडीद,लिंबोळी,सरकी,सोयाबिन,सूर्यफूल",
+  "upbajarSamitis": "NO",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_GHANSAWANGI_APMC",
+  "mandiAddressEn": "Mu. Po. Kumbhar Pimpalgaon, Tal. Ghansawangi, Dist. Jalna",
+  "mandiAddressMr": "\tमु.पो.कुंभारपिंपळगांव ता.घनसावंगी जि.जालना",
+  "talukaCode": "MH_JALNA_GHANSAWANGI",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, millet, wheat, other grains, sorghum, chickpea, green gram, pigeon pea, soybean",
+  "mainCropsMr": "कापूस,बाजरी,गहू,इतर धान्ये,ज्वारी,हरभरा,मूग,तूर,सोयाबिन",
+  "upbajarSamitis": "क.पिंपळगाव,रांजणी,परडगाव,तीर्थपूरी,र.उंचेगाव\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_JAFRABAD_APMC",
+  "mandiAddressEn": "\tJAFRABAD DIST JALNA",
+  "mandiAddressMr": "जाफराबाद जिल्हा जालना",
+  "talukaCode": "MH_JALNA_JAFRABAD",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Wheat, maize, chickpea, pigeon pea, soybean",
+  "mainCropsMr": "गहू,मका,हरभरा,तूर,सोयाबिन",
+  "upbajarSamitis": "माहोरा,टेंभुर्णी,वरूड बु.\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_PARATUR_APMC",
+  "mandiAddressEn": "Mu. Po. Paratur",
+  "mandiAddressMr": "\tमु.पो. परतूूर",
+  "talukaCode": "MH_JALNA_PARATUR",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Maize, Ragi, Bajra, Wheat, Sorghum, Chickpea, Kulthi, Matki, Moong, Toor, Karadayi, Limboali, Peanuts, Soybean, Sunflower",
+  "mainCropsMr": "कापूस,ताग,बाजरी,गहू,ज्वारी,हरभरा,कुलथी,मटकी,मूग,तूर,करडई,लिंबोळी,शेंगदाणे,सोयाबिन,सूर्यफूल",
+  "upbajarSamitis": "साटोणा,वाटूर",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_BHOKARDAN_APMC",
+  "mandiAddressEn": "Agricultural Produce Market Committee, Bhokardan",
+  "mandiAddressMr": "\tकृषी उत्पन्न बाजार समिती, भोकरदन",
+  "talukaCode": "MH_JALNA_BHOKARDAN",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, wheat, jowar, maize, soybean",
+  "mainCropsMr": "कापूस,गहू,ज्वारी,मका,सोयाबिन",
+  "upbajarSamitis": "पिंपळगाव रेणू,राजूर,हसनाबाद,वाल सावंगी\t",
+  "active": true
+ },
+ {
+  "mandiCode": "MH_JALNA_MANTHA_APMC",
+  "mandiAddressEn": "Agricultural Produce Market Committee, Mantha, Dist. Jalna",
+  "mandiAddressMr": "\tकृषी उत्पन्न बाजार समिती, मंठा, जि.जालना",
+  "talukaCode": "MH_JALNA_MANTHA",
+  "districtCode": "MH_JALNA",
+  "stateCode": "MH",
+  "mainCropsEn": "Cotton, wheat, sorghum, mung bean, pigeon pea",
+  "mainCropsMr": "कापूस,गहू,ज्वारी,मूग,तूर",
+  "upbajarSamitis": "तळणी",
+  "active": true
+ }
+]
+}

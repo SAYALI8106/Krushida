@@ -1,0 +1,384 @@
+{
+  "state_master": [
+    {
+      "stateCode": "MH",
+      "stateNameEn": "Maharashtra",
+      "stateNameMr": "महाराष्ट्र",
+      "active": true
+    }
+  ],
+
+  "district_master": [
+    {
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "districtNameEn": "Chhatrapati Sambhajinagar",
+      "districtNameMr": "छत्रपती संभाजीनगर",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "districtCode": "MH_JALNA",
+      "districtNameEn": "Jalna",
+      "districtNameMr": "जालना",
+      "stateCode": "MH",
+      "active": true
+    }
+  ],
+
+  "taluka_master": [
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_CHH_SAMBHAJINAGAR",
+      "talukaNameEn": "Chh. Sambhajinagar",
+      "talukaNameMr": "छ. संभाजीनगर",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_KHULTABAD",
+      "talukaNameEn": "Khultabad",
+      "talukaNameMr": "खुलताबाद",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_KANNAD",
+      "talukaNameEn": "Kannad",
+      "talukaNameMr": "कन्नड",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_PAITHAN",
+      "talukaNameEn": "Paithan",
+      "talukaNameMr": "पैठण",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR",
+      "talukaNameEn": "Gangapur",
+      "talukaNameMr": "गंगापूर",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_VAIJAPUR",
+      "talukaNameEn": "Vaijapur",
+      "talukaNameMr": "वैजापूर",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_SILLOD",
+      "talukaNameEn": "Sillod",
+      "talukaNameMr": "सिल्लोड",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_SOYGAON",
+      "talukaNameEn": "Soegaon",
+      "talukaNameMr": "सोयगाव",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_PHULAMBRI",
+      "talukaNameEn": "Phulambri",
+      "talukaNameMr": "फुलंब्री",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "active": true
+    },
+
+    {
+      "talukaCode": "MH_JALNA_JALNA",
+      "talukaNameEn": "Jalna",
+      "talukaNameMr": "जालना",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_BHOKARDAN",
+      "talukaNameEn": "Bhokardan",
+      "talukaNameMr": "भोकरदन",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_JAFRABAD",
+      "talukaNameEn": "Jafrabad",
+      "talukaNameMr": "जाफ्राबाद",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_BADNAPUR",
+      "talukaNameEn": "Badnapur",
+      "talukaNameMr": "बदनापूर",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_AMBAD",
+      "talukaNameEn": "Ambad",
+      "talukaNameMr": "अंबड",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_GHANSWANGI",
+      "talukaNameEn": "Ghansawangi",
+      "talukaNameMr": "घनसावंगी",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_MANTHA",
+      "talukaNameEn": "Mantha",
+      "talukaNameMr": "मंठा",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    },
+    {
+      "talukaCode": "MH_JALNA_PARTUR",
+      "talukaNameEn": "Partur",
+      "talukaNameMr": "परतूर",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "active": true
+    }
+  ],
+
+  "mandi_master": [
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_APMC",
+      "mandiNameMr": "मुख्य बाजार समिती (छ. संभाजीनगर)",
+      "mandiNameEn": "Main Market Committee (Ch. Sambhajinagar)",
+      "address": "Jadhavwadi, Jalgaon Road, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_CHH_SAMBHAJINAGAR",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["पिंप्रीराजा"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_KANNAD_APMC",
+      "mandiNameMr": "कन्नड बाजार समिती",
+      "mandiNameEn": "Kannad Market Committee",
+      "address": "Kannad, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_KANNAD",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["चिंचोली (लिंबाजी)", "चापानेर", "देवगांव (रंगारी)"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_KHULTABAD_APMC",
+      "mandiNameMr": "खुलताबाद बाजार समिती",
+      "mandiNameEn": "Khultabad Market Committee",
+      "address": "Khultabad, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_KHULTABAD",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": [],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_PAITHAN_APMC",
+      "mandiNameMr": "पैठण बाजार समिती",
+      "mandiNameEn": "Paithan Market Committee",
+      "address": "Paithan, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_PAITHAN",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["पाचोर", "बिडकिण", "विहामांढवा"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR_APMC",
+      "mandiNameMr": "गंगापूर बाजार समिती",
+      "mandiNameEn": "Gangapur Market Committee",
+      "address": "Gangapur, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_GANGAPUR",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["लासुर","तुर्काबाद (खराडी)", "वाळूज"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_PHULAMBRI_APMC",
+      "mandiNameMr": "फुलंब्री बाजार समिती",
+      "mandiNameEn": "Phulambri Market Committee",
+      "address": "Phulambri, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_PHULAMBRI",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["निधोना"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_SILLOD_APMC",
+      "mandiNameMr": "सिल्लोड बाजार समिती",
+      "mandiNameEn": "Sillod Market Committee",
+      "address": "Sillod, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_SILLOD",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["भराडी", "अजिंठा", "अंभाई", "अंधारी", "सोयगाव"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_SOYGAON_APMC",
+      "mandiNameMr": "सोयगाव बाजार समिती",
+      "mandiNameEn": "Soygaon Market Committee",
+      "address": "Soygaon, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_SOYGAON",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": [],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_CHH_SAMBHAJINAGAR_VAIJAPUR_APMC",
+      "mandiNameMr": "वैजापूर बाजार समिती",
+      "mandiNameEn": "Vaijapur Market Committee",
+      "address": "Vaijapur, Ch. Sambhajinagar",
+      "talukaCode": "MH_CHH_SAMBHAJINAGAR_VAIJAPUR",
+      "districtCode": "MH_CHH_SAMBHAJINAGAR",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["शिऊर"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_JALNA_APMC",
+      "mandiNameMr": "जालना बाजार समिती",
+      "mandiNameEn": "Jalna Market Committee",
+      "address": "Jalna, Maharashtra",
+      "talukaCode": "MH_JALNA_JALNA",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["भराडी", "अजिंठा", "अंभाई", "अंधारी", "सोयगाव"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_AMBAD_APMC",
+      "mandiNameMr": "अंबड बाजार समिती",
+      "mandiNameEn": "Ambad Market Committee",
+      "address": "Ambad, Jalna",
+      "talukaCode": "MH_JALNA_AMBAD",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["अंबड", "जामखेड", "शहागड"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_ASHTI_APMC",
+      "mandiNameMr": "अश्टी बाजार समिती",
+      "mandiNameEn": "Ashti Market Committee",
+      "address": "Ashti, Partur, Jalna",
+      "talukaCode": "MH_JALNA_ASHTI",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": [],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_GHANSAWANGI_APMC",
+      "mandiNameMr": "घनसावंगी बाजार समिती",
+      "mandiNameEn": "Ghansawangi Market Committee",
+      "address": "Ghansawangi, Jalna",
+      "talukaCode": "MH_JALNA_GHANSAWANGI",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": [ "कुंभार पिंपळगाव","रांजणी","परडगाव","तीर्थपूरी","र.उंचेगाव"],
+      "active": true
+    },
+
+    {
+    "mandiCode": "MH_JALNA_BADNAPUR_APMC",
+    "mandiNameEn": "Badnapur Market Committee",
+    "address": "Badnapur, Jalna",
+    "talukaCode": "MH_JALNA_BADNAPUR",
+    "districtCode": "MH_JALNA",
+    "stateCode": "MH",
+    "upbajarSamitisArray": ["प्रगत शेतकरी केंद्र"],
+    "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_JAFRABAD_APMC",
+      "mandiNameMr": "जाफ्राबाद बाजार समिती",
+      "mandiNameEn": "Jafrabad Market Committee",
+      "address": "Jafrabad, Jalna",
+      "talukaCode": "MH_JALNA_JAFRABAD",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["माहोरा", "टेंभुर्णी", "वरूड बु."],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_PARTUR_APMC",
+      "mandiNameMr": "परतूर बाजार समिती",
+      "mandiNameEn": "Partur Market Committee",
+      "address": "Partur, Jalna",
+      "talukaCode": "MH_JALNA_PARTUR",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["साटोणा", "वाटूर"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_BHOKARDAN_APMC",
+      "mandiNameMr": "भोकरदन बाजार समिती",
+      "mandiNameEn": "Bhokardan Market Committee",
+      "address": "Bhokardan, Jalna",
+      "talukaCode": "MH_JALNA_BHOKARDAN",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["पिंपळगाव रेणू", "राजूर", "हसनाबाद", "वाल सावंगी"],
+      "active": true
+    },
+
+    {
+      "mandiCode": "MH_JALNA_MANTHA_APMC",
+      "mandiNameMr": "मंठा बाजार समिती",
+      "mandiNameEn": "Mantha Market Committee",
+      "address": "Mantha, Jalna",
+      "talukaCode": "MH_JALNA_MANTHA",
+      "districtCode": "MH_JALNA",
+      "stateCode": "MH",
+      "upbajarSamitisArray": ["तळणी"],
+      "active": true
+    }
+  ]
+}
